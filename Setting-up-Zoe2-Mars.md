@@ -28,3 +28,19 @@ The demo version is recommended since it has debug features quite helping.
 2. Download the [ps2_patches.zip](https://github.com/Nightshades1/Zoe2Mars_Redcase/raw/refs/heads/master/Assets/PS2/ps2_patches.zip) then Extract the `patches` folder inside your PCSX2 `Data Directory`.
 
 3. Download StageDec, See [StageDec - STAGE.DAT Extraction/Build Tool](#stagedec---stagedat-extractionbuild-tool), Decrypt the `STAGE.DAT` (See Bellow on how to use) and copy it to your ZOE2 directory.</br>
+
+### Configuring the game / Testing your changes
+Note: To enable the debug menu, set the `DebugFlag` to 1 inside the `Debugger`->`Globals`, open the pause menu in-game and press L1.</br>
+1. The .elf of both games have been patched so that it load the files from the game directory,</br>
+be sure that in `PCSX2`->`Settings` the `Enable Host Filesystem` is ticked.
+
+2. This must be done on both games, Right click -> `Properties` -> `Patches` and tick `Disable Decryption` that will allow you to play with a fully decrypted STAGE.DAT.
+
+3. Still in the properties, go to `Debug` -> in the `Import Symbols` add the one found in the game folder named `globals.sym`.
+
+If everything is fine, you booted the game with a fully decrypted `STAGE.DAT`, Now you can open the PCSX2 Debugger, </br>
+when you click on the `Globals` tab, the `globals.sym` will reveal some Variables that i added.</br>
+</br>
+You can replace the `STAGE.DAT` at runtime but `be sure that you aren't adding or removing bytes or the game will crash`, In the `Globals` window, simply set the value of `LoadRequest` to `4113` the game will reload the stage and re-initialize the data.</br>
+</br>
+Do not reload the stage during a FMV or the game thread will be locked.
