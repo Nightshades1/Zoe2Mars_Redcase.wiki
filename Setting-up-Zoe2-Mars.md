@@ -1,0 +1,31 @@
+# Setting up Zoe2 Mars
+For now only the Demo is supported, the full version will be supported later however to debug the game, the Demo version is better, it doesn't have Denuvo and it is in fact the full game with some engine features removed, as long as you have all the assets from the full version.
+However the entire game can be played in addition to the vs mode and the extra missions that can be opened via the in-game mod panel.
+
+1. Copy your installation from the full version over your demo installation at `Steam\steamapps\common\ZONE OF THE ENDERS THE 2nd RUNNER MARS ANUBIS ZONE OF THE ENDERS MARS ORANGE CASE`.
+
+2. Download the files at [Assets/Steam/Demo Version](Assets/Steam/Demo%20Version) and copy `Zoe2Mars.exe`,`steam_appid.txt` to your game directory, The .exe has been patched to disable all STAGE.DAT decryption, allowing you to start the game directly with IDA if wanted.
+
+3. (Skip if not the demo version) Extract `cygames pac.zip` in your game directory.
+
+4. it is recommended to make a `Backup` folder and to copy/paste the original `STAGE.DAT` before using `StageDec`, See [StageDec - STAGE.DAT Extraction/Build Tool](#stagedec---stagedat-extractionbuild-tool).
+
+5. Once you have extracted all files from the original `STAGE.DAT` by using StageDec, you will have the decrypted one output where StageDec is located, you can either copy/paste it to your game/ZOE2 folder and start `Zoe2Mars_Redcase_Launcher.exe` or mess around and build a new STAGE.DAT for research/testing purpose.
+
+### Using the Mod Panel
+Most features have a tooltip about what it does, just hover the (?).
+* Ins/Insert key to open/hide the panel.
+* If you want to intercept the cygames files, such as extracting only the files of your language as they are readt by the game, you can do so by enabling the option in the mod panel -> Settings.</br>
+
+Alternatively you can extract all cygames pack by using https://github.com/Surihix/CyArchiveTool then move all the cygames .pac elsewhere, the game will then load the files from the game directory instead of the .pac, you can also see the change at runtime if you reload the stage/menu in question.
+
+# Setting up Zoe2 (Demo) and Special Edition (PS2)
+Games data aren't provided, only the patched .elf and empty folders are, you will need to download the ps2 demo of the 2nd runner, or the full game of the 2nd runner (SpecialEdition).</br>
+</br>
+The demo version is recommended since it has debug features quite helping.
+
+1. I recommend to open `PCSX2` -> `Tool` -> `Open Data Directory` and extract your game `.iso` in the PCSX2 `games` folder, you can delete the original `.elf` and `system.cnf`.
+
+2. Download the [ps2_patches.zip](https://github.com/Nightshades1/Zoe2Mars_Redcase/raw/refs/heads/master/Assets/PS2/ps2_patches.zip) then Extract the `patches` folder inside your PCSX2 `Data Directory`.
+
+3. Download StageDec, See [StageDec - STAGE.DAT Extraction/Build Tool](#stagedec---stagedat-extractionbuild-tool), Decrypt the `STAGE.DAT` (See Bellow on how to use) and copy it to your ZOE2 directory.</br>
