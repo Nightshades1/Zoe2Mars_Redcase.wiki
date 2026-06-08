@@ -1,4 +1,3 @@
-# Setting up Zoe2 Mars
 For now only the Demo is supported, the full version will be supported later however to debug the game, the Demo version is better, it doesn't have Denuvo and it is in fact the full game with some engine features removed, as long as you have all the assets from the full version.
 However the entire game can be played in addition to the vs mode and the extra missions that can be opened via the in-game mod panel.
 
