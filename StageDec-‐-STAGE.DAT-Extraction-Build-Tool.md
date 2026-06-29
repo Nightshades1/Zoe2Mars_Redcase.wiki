@@ -18,7 +18,7 @@ Head over your game installation, `Tool->StageDec->Extract.bat`, the original de
 ## Building a new STAGE.DAT
 Depending on the Demo (suffixed with _DemoVersion) or Full Version, you will need to run the appropriate .bat due to the full version requiring the encryption of the header.
 
-1. `Build_And_Copy(DataCnf).bat` is the recommended way to **<u>MANUALLY</u>** <u>organize your files within a STAGE</u> as the game load and initialize the files based in their order, For example attempting to load a .mdz before a .tex, the game engine may run into dependencies issue and directly crash, .hzt (HazardTree) and .hz2 follow a similar concept.
+1. `Build_And_Copy(DataCnf).bat` is the recommended way to **<u>MANUALLY</u>** <u>organize your files within a STAGE</u> based on the `data.cnf` file within each stage as the game load and initialize the files based in their order, For example attempting to load a .mdz before a .tex, the game engine may run into dependencies issue and directly crash, .hzt (HazardTree) and .hz2 follow a similar concept.
 
 ## Continuous Testing against a specific file or a complete stage
 If you have a fast SSD you may be tempted to use the automatic grouping of files based on the layout of the folders by running `Build_And_Copy(Auto).bat` however you must not add any bytes or remove any bytes, writing over 600MB every times will reduce the lifespan of your SSD.
