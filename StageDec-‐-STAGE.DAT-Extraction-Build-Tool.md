@@ -44,7 +44,9 @@ I selected all bytes then `Edit->Insert/Overwrite->Overwrite Bytes`, saved the m
 ***
 7. Inside the Game, Open the mod panel with the `Ins/Insert` key and click on `Restart Stage` to reload all resident resources and the stage data in question, the result of the experience (See Image)
 
-Basically Ardjet MoTion Sequence List was modified so bad that she went passive after her initial skill (wisp) since there is no pointer to fetch the data about her bones (making the animation frame), she's flying with a "V" pose, However you can still trigger some of her skill if you push her with the grab or damage her, since behind it there is a massive amount of AI thinking driven by the script and implemented in the engine to handle the logic of her coat, the missiles etc, But yeah she will stay in V pose 😂 </br>
+Basically Ardjet MoTion Sequence List was modified so bad that she went passive after her initial skill (wisp) since there is no pointer to fetch the data about her bones (making the animation frame), she's flying with a "V" pose, However you can still trigger some of her skill if you push her with the grab or damage her, since behind it there is a massive amount of AI thinking driven by the script and implemented in the engine to handle the logic of her coat, the missiles etc, But yeah she will stay in V pose 😂
+
+
 <img width="80%" height="80%" alt="image" src="https://github.com/user-attachments/assets/ef7115d9-7aae-46d8-827a-17799a66b542" />
 
 
