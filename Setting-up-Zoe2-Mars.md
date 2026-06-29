@@ -1,5 +1,4 @@
-For now only the Demo is supported, the full version will be supported later however to debug the game, the Demo version is better, it doesn't have Denuvo and it is in fact the full game with some engine features removed, as long as you have all the assets from the full version.
-However the entire game can be played in addition to the vs mode and the extra missions that can be opened via the in-game mod panel.
+The Demo version is better, it doesn't have Denuvo and it is in fact the full game with some engine features removed, as long as you have all the assets from the full version, The entire game can be played in addition to the vs mode and the extra missions that can be opened via the in-game mod panel (difficulty as well).
 
 1. Copy your installation from the full version over your demo installation at `Steam\steamapps\common\ZONE OF THE ENDERS THE 2nd RUNNER MARS ANUBIS ZONE OF THE ENDERS MARS ORANGE CASE`.
 
@@ -7,9 +6,12 @@ However the entire game can be played in addition to the vs mode and the extra m
 
 3. (Skip if not the demo version) Extract `cygames pac.zip` in your game directory.
 
-4. it is recommended to make a `Backup` folder and to copy/paste the original `STAGE.DAT` before using `StageDec`, See [StageDec - STAGE.DAT Extraction/Build Tool](https://github.com/Nightshades1/Zoe2Mars_Redcase/wiki/StageDec-%E2%80%90-STAGE.DAT-Extraction-Build-Tool).
+4. Create a `Backup` folder and copy/paste the original `STAGE.DAT` inside the `Backup` folder before using `StageDec`, See [StageDec - STAGE.DAT Extraction/Build Tool](https://github.com/Nightshades1/Zoe2Mars_Redcase/wiki/StageDec-%E2%80%90-STAGE.DAT-Extraction-Build-Tool).
 
-5. Once you have extracted all files from the original `STAGE.DAT` by using StageDec, you will have the decrypted one output where StageDec is located, you can either copy/paste it to your game/ZOE2 folder and start `Zoe2Mars_Redcase_Launcher.exe` or mess around and build a new STAGE.DAT for research/testing purpose.
+5. Once you have extracted all files from the original `STAGE.DAT` by using StageDec, you will have the decrypted one output where StageDec is located, batch files (.bat) are provided for a direct use relative to the game folder.
+
+6. The full version executable require the re-encryption of the header when building the STAGE.DAT,
+It is highly advised to run `Build_And_Copy(DataCnf).bat` or `Build_And_Copy(DataCnf)_DemoVersion` if using the demo version, The files will be added in the order as they were interlinked during the compilation of the game/scan of the scripts otherwise you will run into collision issues on Deimos (due to .hz2).
 
 ### Using the Mod Panel
 Most features have a tooltip about what it does, just hover the (?).
