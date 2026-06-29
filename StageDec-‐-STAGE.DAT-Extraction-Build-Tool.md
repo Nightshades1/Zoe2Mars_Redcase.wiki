@@ -1,5 +1,5 @@
 Is included and can be downloaded from the latest mod [releases](https://github.com/Nightshades1/Zoe2Mars_Redcase/releases).
-You may have a look at the [Samples batch files](Samples) on how to use StageDec, in addition the CLI have his own example/help, single Backward slashes also work.
+Every batch files are included for an immediate use, in addition the CLI have his own example/help, single Backward slashes also work.
 ### USAGE EXAMPLE
 ```
 stage:
