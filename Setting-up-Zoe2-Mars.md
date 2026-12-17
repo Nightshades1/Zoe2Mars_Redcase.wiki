@@ -20,10 +20,9 @@ Most features have a tooltip about what it does, just hover the (?).
 
 Alternatively you can extract all cygames pack by using https://github.com/Surihix/CyArchiveTool then move all the cygames .pac elsewhere, the game will then load the files from the game directory instead of the .pac, you can also see the change at runtime if you reload the stage/menu in question.
 
-# Setting up Zoe2 (Demo) and Special Edition (PS2)
-Games data aren't provided, only the patched .elf and empty folders are, you will need to download the ps2 demo of the 2nd runner, or the full game of the 2nd runner (SpecialEdition).</br>
+# Setting up Zoe2 Special Edition (PS2)
+Games data aren't provided, only the patched .elf and empty folders are, you will need to download The full game of the 2nd runner European (SpecialEdition).</br>
 </br>
-The demo version is recommended since it has debug features quite helping.
 
 1. I recommend to open `PCSX2` -> `Tool` -> `Open Data Directory` and extract your game `.iso` in the PCSX2 `games` folder, you can delete the original `.elf` and `system.cnf`.
 
@@ -32,17 +31,18 @@ The demo version is recommended since it has debug features quite helping.
 3. Download StageDec, See [StageDec - STAGE.DAT Extraction/Build Tool](https://github.com/Nightshades1/Zoe2Mars_Redcase/wiki/StageDec-%E2%80%90-STAGE.DAT-Extraction-Build-Tool), Decrypt the `STAGE.DAT` (See Bellow on how to use) and copy it to your ZOE2 directory.</br>
 
 ### Configuring the game / Testing your changes
-Note: To enable the debug menu, set the `DebugFlag` to 1 inside the `Debugger`->`Globals`, open the pause menu in-game and press L1.</br>
-1. The .elf of both games have been patched so that it load the files from the game directory,</br>
+1. The .elf of both games have been patched so that it load the files from the game directory</br>
 be sure that in `PCSX2`->`Settings` the `Enable Host Filesystem` is ticked.
 
-2. This must be done on both games, Right click -> `Properties` -> `Patches` and tick `Disable Decryption` that will allow you to play with a fully decrypted STAGE.DAT.
+2. Right click on the game -> `Properties` -> `Patches` and tick `Loose stage files (host:)` that will allow you to play the entire game with the "stage" folder.
 
 3. Still in the properties, go to `Debug` -> in the `Import Symbols` add the one found in the game folder named `globals.sym`.
 
-If everything is fine, you booted the game with a fully decrypted `STAGE.DAT`, Now you can open the PCSX2 Debugger, </br>
-when you click on the `Globals` tab, the `globals.sym` will reveal some Variables that i added.</br>
+If everything is fine, you booted the game just fine, Now you can open the PCSX2 Debugger,</br>
+when you click on the `Globals` tab, the `Globals.sym` will reveal some Variables that i added.</br>
 </br>
-You can replace the `STAGE.DAT` at runtime but `be sure that you aren't adding or removing bytes or the game will crash`, In the `Globals` window, simply set the value of `LoadRequest` to `4113` the game will reload the stage and re-initialize the data.</br>
+In the `Globals` window, simply set the value of `LoadRequest` to `4113` the game will reload the stage and re-initialize the data.</br>
+
+For extra-mission or versus mode, manually restart the level, due to how the game load the dependencies, the `4113` flags will crash the game</br>
 </br>
 Do not reload the stage during a FMV or the game thread will be locked.
