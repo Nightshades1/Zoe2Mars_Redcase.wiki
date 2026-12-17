@@ -37,8 +37,9 @@ Alternatively you can extract all cygames pack by using https://github.com/Surih
 5. Run `Extract_PS2.bat`.
 6. Run `Build_PS2.bat`
 * The PS2 Version require a mini `STAGE.DAT` only with the raw soundpaks data due to how the Audio is streamed, You are also required to accordingly update the data.cnf in case of file addition/deletion.
-6. Inside PCSX2, Right click on the game `SLES_511.13` -> `Properties` -> `Emulation` -> Then enable `Enable host filesystem`.
-7. Still in the settings -> `Patches` and tick `Loose stage files (host:)` that will allow you to play the entire game with the "stage" folder.
+7. Inside PCSX2, Right click on the game `SLES_511.13` -> `Properties` -> `Emulation` -> Then enable `Enable host filesystem`.
+8. Still in the settings -> `Patches` and tick `Loose stage files (host:)` that will allow you to play the entire game with the "stage" folder.
+9. Boot the game 🤐
 
 ### Test / Debug
 From PCSX2 right click the game and `properties` -> `Debug` -> in the `Import Symbols` add the one found in the game folder named `Globals.sym`.
