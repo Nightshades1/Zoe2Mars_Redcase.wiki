@@ -28,7 +28,7 @@ Alternatively you can extract all cygames pack by using https://github.com/Surih
 ## Setting up Zoe2 Special Edition (PS2)
 1. Games data aren't provided, only the patched .elf is, you will need to download The full game of the 2nd runner European (SpecialEdition) SLES_51113.
 
-2. Download the `ps2_package.zip` from [Assets/PS2](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/PS2) I recommend to open `PCSX2` -> `Tool` -> `Open Data Directory` and extract `ps2_package.zip` here, Finally extract the content of your game `.iso` in the PCSX2 `games/zoe2_special_edition` foldern you can delete the `system.cnf`, be sure that you do not overwrite the patched .elf by mistake when extracting your game.
+2. Download the `ps2_package.zip` from [Assets/PS2](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/PS2) I recommend to open `PCSX2` -> `Tool` -> `Open Data Directory` and extract `ps2_package.zip` here, Finally extract the content of your game `.iso` in the `games/zoe2_special_edition` folder you can delete the `system.cnf`, be sure that you do not overwrite the patched .elf by mistake when extracting your game.
 
 3. Copy `StageDec.exe` and `strlist.txt` to the root of your game directory, your directory must match the following structure (See Image)
 <img width="668" height="258" alt="image" src="https://github.com/user-attachments/assets/487b0f4f-4b14-4f92-9345-bcb9f3beb01f" />
