@@ -35,22 +35,19 @@ Alternatively you can extract all cygames pack by using https://github.com/Surih
 
 4. Go to `ZOE2` folder and move the original `STAGE.DAT` to the backup folder.
 5. Run `Extract_PS2.bat`.
+6. Run `Build_PS2.bat`
+* The PS2 Version require a mini `STAGE.DAT` only with the raw soundpaks data due to how the Audio is streamed, You are also required to accordingly update the data.cnf in case of file addition/deletion.
 6. Inside PCSX2, Right click on the game `SLES_511.13` -> `Properties` -> `Emulation` -> Then enable `Enable host filesystem`.
 7. Still in the settings -> `Patches` and tick `Loose stage files (host:)` that will allow you to play the entire game with the "stage" folder.
 
-### Configuring the game / Testing your changes
-1. The .elf of both games have been patched so that it load the files from the game directory.</br>
-be sure that in `PCSX2`->`Settings` the `Enable Host Filesystem` is ticked.
-
-2. Right click on the game -> `Properties` -> `Patches` and tick `Loose stage files (host:)` that will allow you to play the entire game with the "stage" folder.
-
-3. Still in the properties, go to `Debug` -> in the `Import Symbols` add the one found in the game folder named `globals.sym`.
-
-If everything is fine, you booted the game just fine, Now you can open the PCSX2 Debugger,</br>
+### Test / Debug
+From PCSX2 right click the game and `properties` -> `Debug` -> in the `Import Symbols` add the one found in the game folder named `Globals.sym`.
+You can open the PCSX2 Debugger,</br>
 when you click on the `Globals` tab, the `Globals.sym` will reveal some Variables that i added.</br>
 </br>
-In the `Globals` window, simply set the value of `LoadRequest` to `4113` the game will reload the stage and re-initialize the data.</br>
+In the `Globals` window, simply set the value of `LoadRequest` to `4113` the game will reload the stage by re-initializing all the data.</br>
 
-For extra-mission or versus mode, manually restart the level, due to how the game load the dependencies, the `4113` flags will crash the game.</br>
+# This applies to both the PC/PS2 Version
+For extra-mission or versus mode, manually restart the level, due to how the game load the dependencies, the `4113` flags will crash the game, you can use flag `18` to restart the scene without reloading the data but you won't see your changes.</br>
 </br>
 Do not reload the stage during a FMV or the game thread will be locked.
