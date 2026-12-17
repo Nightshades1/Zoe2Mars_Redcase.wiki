@@ -29,7 +29,7 @@ Most features have a tooltip about what it does, just hover the (?).
 Alternatively you can extract all cygames pack by using https://github.com/Surihix/CyArchiveTool then move all the cygames .pac elsewhere, the game will then load the files from the game directory instead of the .pac, you can also see the change at runtime if you reload the stage/menu in question.
 
 # Setting up Zoe2 Special Edition (PS2)
-Games data aren't provided, only the patched .elf and empty folders are, you will need to download The full game of the 2nd runner European (SpecialEdition).</br>
+Games data aren't provided, only the patched .elf and empty folders are, you will need to download The full game of the 2nd runner European (SpecialEdition) SLES_51113.</br>
 </br>
 
 1. I recommend to open `PCSX2` -> `Tool` -> `Open Data Directory` and extract your game `.iso` in the PCSX2 `games` folder, you can delete the original `.elf` and `system.cnf`.
