@@ -1,9 +1,9 @@
 The Demo version is better, it doesn't have Denuvo and it is in fact the full game with some engine features removed, as long as you have all the assets from the full version, The entire game can be played in addition to the vs mode and the extra missions that can be opened via the in-game mod panel (difficulty as well).
 
-### Issues that may happen
+# Issues that may happen
 * If the mod panel doesn't show up when using INS/INSERT key then the rendering hook may have failed for some reason, just restart the game using the launcher.
 
-# Setting up ZOE2 Mars (Demo with full version data)
+## Setting up ZOE2 Mars (Demo with full version data)
 1. Copy everything `EXCEPT Zoe2Mars.exe` from the full version over the demo installation at `Steam\steamapps\common\ZONE OF THE ENDERS THE 2nd RUNNER MARS ANUBIS ZONE OF THE ENDERS MARS ORANGE CASE`.
 
 2. Download the files at [Assets/Steam/Demo Version](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/Steam/Demo%20Version), copy `steam_appid.txt` to your game directory and extract `cygames pac.zip` in your game directory (Right click -> extract here). 
@@ -14,7 +14,7 @@ The Demo version is better, it doesn't have Denuvo and it is in fact the full ga
 
 5. Start the game with `Zoe2Mars_Redcase_Launcher.exe`
 
-# Setting up ZOE2 Mars (Full Version)
+## Setting up ZOE2 Mars (Full Version)
 1. Download the `steam_appid.txt` file at [Assets/Steam/Full Version](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/Steam/Full%20Version), copy it to your game directory.
 
 2. Move the original `STAGE.DAT` from the `ZOE2` folder inside the `backup` folder before using `StageDec`.
@@ -28,7 +28,7 @@ Most features have a tooltip about what it does, just hover the (?).
 
 Alternatively you can extract all cygames pack by using https://github.com/Surihix/CyArchiveTool then move all the cygames .pac elsewhere, the game will then load the files from the game directory instead of the .pac, you can also see the change at runtime if you reload the stage/menu in question.
 
-# Setting up Zoe2 Special Edition (PS2)
+## Setting up Zoe2 Special Edition (PS2)
 Games data aren't provided, only the patched .elf and empty folders are, you will need to download The full game of the 2nd runner European (SpecialEdition) SLES_51113.</br>
 </br>
 
