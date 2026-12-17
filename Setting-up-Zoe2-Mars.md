@@ -1,17 +1,25 @@
 The Demo version is better, it doesn't have Denuvo and it is in fact the full game with some engine features removed, as long as you have all the assets from the full version, The entire game can be played in addition to the vs mode and the extra missions that can be opened via the in-game mod panel (difficulty as well).
 
-1. Copy your installation from the full version over your demo installation at `Steam\steamapps\common\ZONE OF THE ENDERS THE 2nd RUNNER MARS ANUBIS ZONE OF THE ENDERS MARS ORANGE CASE`.
+### Issues that may happen
+* If the mod panel doesn't show up when using INS/INSERT key then the rendering hook may have failed for some reason, just restart the game using the launcher.
 
-2. Download the files at [Assets/Steam/Demo Version](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/Steam/Demo%20Version) and copy `Zoe2Mars.exe`,`steam_appid.txt` to your game directory, The .exe has been patched to disable all STAGE.DAT decryption, allowing you to start the game directly with IDA if wanted.
+# Setting up ZOE2 Mars (Demo with full version data)
+1. Copy everything `EXCEPT Zoe2Mars.exe` from the full version over the demo installation at `Steam\steamapps\common\ZONE OF THE ENDERS THE 2nd RUNNER MARS ANUBIS ZONE OF THE ENDERS MARS ORANGE CASE`.
 
-3. (Skip if not the demo version) Extract `cygames pac.zip` in your game directory.
+2. Download the files at [Assets/Steam/Demo Version](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/Steam/Demo%20Version), copy `steam_appid.txt` to your game directory and extract `cygames pac.zip` in your game directory (Right click -> extract here). 
 
-4. Create a `Backup` folder and copy/paste the original `STAGE.DAT` inside the `Backup` folder before using `StageDec`, See [StageDec - STAGE.DAT Extraction/Build Tool](https://github.com/Nightshades1/Zoe2Mars_Redcase/wiki/StageDec-%E2%80%90-STAGE.DAT-Extraction-Build-Tool).
+3. Move the original `STAGE.DAT` from the `ZOE2` folder inside the `backup` folder before using `StageDec`.
 
-5. Once you have extracted all files from the original `STAGE.DAT` by using StageDec, you will have the decrypted one output where StageDec is located, batch files (.bat) are provided for a direct use relative to the game folder.
+4. Go to your game folder -> `Tool\StageDec` and run `Extract.bat`
 
-6. The full version executable require the re-encryption of the header when building the STAGE.DAT,
-It is highly advised to run `Build_And_Copy(DataCnf).bat` or `Build_And_Copy(DataCnf)_DemoVersion` if using the demo version, The files will be added in the order as they were interlinked during the compilation of the game/scan of the scripts otherwise you will run into collision issues on Deimos (due to .hz2).
+5. Start the game with `Zoe2Mars_Redcase_Launcher.exe`
+
+# Setting up ZOE2 Mars (Full Version)
+1. Download the `steam_appid.txt` file at [Assets/Steam/Full Version](https://github.com/Nightshades1/Zoe2Mars_Redcase/tree/master/Assets/Steam/Full%20Version), copy it to your game directory.
+
+2. Move the original `STAGE.DAT` from the `ZOE2` folder inside the `backup` folder before using `StageDec`.
+3. Go to your game folder -> `Tool\StageDec` and run `Extract.bat`
+4. Start the game with `Zoe2Mars_Redcase_Launcher.exe`
 
 ### Using the Mod Panel
 Most features have a tooltip about what it does, just hover the (?).
